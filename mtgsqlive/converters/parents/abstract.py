@@ -1,3 +1,8 @@
+# Postponed evaluation of annotations (PEP 563) so the `X | Y` union syntax
+# below (Python 3.10+) is never evaluated at runtime. Required for the EC2
+# set ingestor, which runs mtgsqlive on Python 3.7.
+from __future__ import annotations
+
 import abc
 import datetime
 import pathlib
